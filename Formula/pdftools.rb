@@ -5,23 +5,23 @@ class Pdftools < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.2.0/pdftools-0.2.0-macos-aarch64.tar.gz"
-      sha256 "84df41f16a0c0dfc72feb34ef31f84a7ad44d86dcc9a5d9a411b95eb051d9cad"
+      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.3.0/pdftools-0.3.0-macos-aarch64.tar.gz"
+      sha256 "858b98e5e78ad8a72cdce4015e5431cb0384033c249a737213d20abaa0ced4f9"
     end
     on_intel do
-      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.2.0/pdftools-0.2.0-macos-x86_64.tar.gz"
-      sha256 "ae1e8afc945e92fbd7a0b43815b974003f431f5ad679e6cf7d424aab225ae379"
+      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.3.0/pdftools-0.3.0-macos-x86_64.tar.gz"
+      sha256 "16ca4b8357e445f05b81cbd21a666c31cd02b23c8c03991094f14fdc23657341"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.2.0/pdftools-0.2.0-linux-aarch64.tar.gz"
-      sha256 "8d9334084016248b1abdb35b880df14710188da95d73b92f71b73f71f50aa42f"
+      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.3.0/pdftools-0.3.0-linux-aarch64.tar.gz"
+      sha256 "6501da8044ab758e1f3330201f2230afa77785567e16a685877ba0dc8579b25c"
     end
     on_intel do
-      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.2.0/pdftools-0.2.0-linux-x86_64.tar.gz"
-      sha256 "6e82675de64df523dabfa255f4faa7a8fa38e565e907881c932939fd0d49d9e7"
+      url "https://github.com/WilliamOtieno/pdftools/releases/download/v0.3.0/pdftools-0.3.0-linux-x86_64.tar.gz"
+      sha256 "52320708a8a793e0930ee26535d0d38240f6e8a13e89bc1fb91ae7f330c916c5"
     end
   end
 
